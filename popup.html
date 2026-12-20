@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>自动重试下载</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span id="statusDot" class="dot" aria-hidden="true"></span>
+        <span>自动重试下载</span>
+      </div>
+      <button id="openOptions" class="icon-button" type="button" title="设置" aria-label="设置">⚙</button>
+    </header>
+
+    <section class="stats" aria-label="统计">
+      <div class="stat">
+        <span id="statScheduled" class="stat-value">0</span>
+        <span class="stat-label">等待中</span>
+      </div>
+      <div class="stat">
+        <span id="statRetries" class="stat-value">0</span>
+        <span class="stat-label">已重试</span>
+      </div>
+      <div class="stat">
+        <span id="statSucceeded" class="stat-value">0</span>
+        <span class="stat-label">成功</span>
+      </div>
+      <div class="stat">
+        <span id="statFailed" class="stat-value">0</span>
+        <span class="stat-label">放弃</span>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>等待重试</h2>
+        <span id="activeCount" class="muted">0</span>
+      </div>
+      <div id="activeList" class="active-list">
+        <p class="empty">暂无失败任务</p>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button id="scan" class="primary" type="button">立即扫描失败任务</button>
+      <button id="retryAll" class="secondary" type="button" title="跳过等待时间，立刻重试所有排队中的任务">立即重试</button>
+      <button id="resetFailed" class="secondary" type="button" title="把已放弃的任务重新排队">重试已放弃</button>
+      <button id="openOptions2" class="secondary" type="button">设置</button>
+    </div>
+
+    <p id="message" class="message" role="status"></p>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

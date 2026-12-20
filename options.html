@@ -1,0 +1,123 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>鑷姩閲嶈瘯涓嬭浇 鈥?璁剧疆</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="head">
+        <div>
+          <h1>鑷姩閲嶈瘯涓嬭浇</h1>
+          <p class="sub">澶辫触鎴栦腑鏂殑涓嬭浇浼氭寜閫€閬块棿闅旇嚜鍔ㄦ仮澶嶏紱浼樺厛鏂偣缁紶锛屽繀瑕佹椂閲嶆柊涓嬭浇銆?/p>
+        </div>
+        <span id="enabledBadge" class="badge">宸插惎鐢?/span>
+      </header>
+
+      <form id="settingsForm">
+        <section class="card">
+          <h2>鍩烘湰</h2>
+
+          <label class="row switch-row">
+            <span>
+              <strong>鍚敤鑷姩閲嶈瘯</strong>
+              <small>鍏抽棴鍚庝笉浼氬啀瀹夋帓鏂扮殑閲嶈瘯锛屽凡瀹夋帓鐨勪换鍔′細鍦ㄤ笅娆¤Е鍙戞椂鏆傚仠銆?/small>
+            </span>
+            <input id="enabled" name="enabled" type="checkbox">
+          </label>
+
+          <label class="row switch-row">
+            <span>
+              <strong>鍚姩鏃舵壂鎻?/strong>
+              <small>Firefox 鍚姩鍚庢壂鎻忓凡鏈夌殑涓柇涓嬭浇銆?/small>
+            </span>
+            <input id="scanOnStartup" name="scanOnStartup" type="checkbox">
+          </label>
+
+          <label class="row switch-row">
+            <span>
+              <strong>蹇界暐鐢ㄦ埛鍙栨秷</strong>
+              <small>涓嶉噸璇曚綘鎵嬪姩鍙栨秷鐨勪笅杞姐€?/small>
+            </span>
+            <input id="skipUserCanceled" name="skipUserCanceled" type="checkbox">
+          </label>
+
+          <label class="row switch-row">
+            <span>
+              <strong>鏀惧純鏃堕€氱煡</strong>
+              <small>杈惧埌鏈€澶ф鏁板悗寮瑰嚭涓€鏉?Firefox 閫氱煡銆?/small>
+            </span>
+            <input id="notifyOnGiveUp" name="notifyOnGiveUp" type="checkbox">
+          </label>
+        </section>
+
+        <section class="card">
+          <h2>閲嶈瘯绛栫暐</h2>
+
+          <label class="row">
+            <span>
+              <strong>鏈€澶у皾璇曟鏁?/strong>
+              <small>1鈥?0 娆★紱杈惧埌鍚庢爣璁颁负鏀惧純銆?/small>
+            </span>
+            <input id="maxAttempts" name="maxAttempts" type="number" min="1" max="20" step="1">
+          </label>
+
+          <label class="row">
+            <span>
+              <strong>棣栨绛夊緟锛堢锛?/strong>
+              <small>鍙戠幇澶辫触浠诲姟鍚庡厛绛夊涔呭啀灏濊瘯缁紶锛涢粯璁?5 鍒嗛挓锛屾渶灏?60 绉掋€?/small>
+            </span>
+            <input id="firstDelaySec" name="firstDelaySec" type="number" min="30" max="86400" step="1">
+          </label>
+
+          <label class="row">
+            <span>
+              <strong>缁紶瑙傚療锛堢锛?/strong>
+              <small>璋冪敤缁紶鍚庣瓑澶氫箙纭鏄惁鐪熺殑鏈夎繘灞曪紱榛樿 5 鍒嗛挓銆?/small>
+            </span>
+            <input id="resumeGraceSec" name="resumeGraceSec" type="number" min="30" max="86400" step="1">
+          </label>
+
+          <label class="row">
+            <span>
+              <strong>鍩虹閫€閬匡紙绉掞級</strong>
+              <small>姣忔澶辫触鍚庣殑绛夊緟鍩烘暟锛岄粯璁?5 鍒嗛挓锛涗箣鍚庣炕鍊嶃€?/small>
+            </span>
+            <input id="baseDelaySec" name="baseDelaySec" type="number" min="30" max="3600" step="1">
+          </label>
+
+          <label class="row">
+            <span>
+              <strong>鏈€澶у欢杩燂紙绉掞級</strong>
+              <small>閫€閬夸笂闄愶紝榛樿 60 鍒嗛挓锛涙瘡娆″け璐ョ炕鍊嶏紝鐩村埌杩欎釜鍊笺€?/small>
+            </span>
+            <input id="maxDelaySec" name="maxDelaySec" type="number" min="120" max="86400" step="1">
+          </label>
+        </section>
+
+        <div class="actions">
+          <button id="save" class="primary" type="submit">淇濆瓨璁剧疆</button>
+          <button id="reset" class="secondary" type="button">鎭㈠榛樿</button>
+          <button id="scan" class="secondary" type="button">绔嬪嵆鎵弿</button>
+        </div>
+
+        <p id="message" class="message" role="status"></p>
+      </form>
+
+      <section class="card notes">
+        <h2>璇存槑</h2>
+        <ul>
+          <li>鍙戠幇澶辫触鍚庡厛绛夊緟鈥滈娆＄瓑寰呪€濓紝鍐嶈皟鐢?<code>downloads.resume()</code> 鏂偣缁紶锛涚瓑寰呪€滅画浼犺瀵熲€濆悗浠嶆棤杩涘睍锛屾墠鐢ㄥ師 URL 閲嶆柊涓嬭浇銆?/li>
+          <li>閲嶆柊涓嬭浇鍙兘淇濈暀鏂囦欢鍚嶏紝涓嶈兘淇濈暀鍘熸潵鐨勫瓙鐩綍锛汧irefox 鐨勪笅杞?API 涓嶆彁渚涢粯璁や笅杞界洰褰曠殑缁濆璺緞銆?/li>
+          <li>鍘熻姹傜殑 Cookie / Referer 鏃犳硶瀹屾暣澶嶅埗锛涢渶瑕佺櫥褰曟垨闃茬洍閾剧殑閾炬帴鍙兘鎸佺画澶辫触銆?/li>
+          <li>鎵€鏈夋暟鎹彧淇濆瓨鍦ㄦ湰鏈?<code>storage.local</code>锛屼笉浼氫笂浼犮€?/li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="options.js"></script>
+  </body>
+</html>
+

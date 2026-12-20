@@ -1,0 +1,60 @@
+# Build artifacts
+*.xpi
+*.zip
+*.crx
+dist/
+build/
+
+# Firefox profiles and test data
+*-profile/
+*-profile-*/
+unsigned-test-profile/
+profile/
+profiles/
+storage/
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.jsonlz4
+
+# Logs and screenshots
+*.log
+logs/
+/*.png
+/*.jpg
+/*.jpeg
+/*.webp
+/*.gif
+*.har
+
+# Local credentials and command transcripts
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.secret
+secrets/
+_b*.txt
+*credentials*
+*api-key*
+*api_key*
+*token*.txt
+
+# Local / generated files
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
+*.backup
+*.tmp
+*.temp
+*.swp
+*~

@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "自动重试下载",
+  "version": "1.0.16",
+  "description": "自动重启 Firefox 中失败或中断的下载任务；支持退避重试、恢复下载和失败通知。",
+  "permissions": [
+    "downloads",
+    "storage",
+    "alarms",
+    "notifications"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "action": {
+    "default_title": "自动重试下载",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icons/icon-48.png",
+      "96": "icons/icon-96.png"
+    }
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": false
+  },
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png",
+    "128": "icons/icon-128.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "auto-retry-downloads@dsh4.local",
+      "strict_min_version": "115.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  }
+}
